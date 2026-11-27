@@ -31,9 +31,9 @@ body{
     color: rgb(59, 59, 59);
     border-radius: 8px;
 }
-.logocska{
+#logocska{
     display: block;
-    height: 7vh;
+    height: 22%;
     width: auto;
     margin-top: -5%;
     margin-bottom: 0%;

@@ -3,6 +3,9 @@
 }
 body{
     margin: 0;
+    background-image: url(photos/2005FB1.JPG);
+    background-repeat: no-repeat;
+    background-size: cover;
 }
 header{
     background-color: hsl(0, 0%, 86%);
@@ -12,16 +15,27 @@ header{
 .navbar{
     background-color: hsl(0, 0%, 15%);
     height: 50px;
+    width: auto;
 }
 aside{
     width: 20%;
     float: left;
     padding: 10px;
+    background-color: rgb(44, 44, 44);
+    border-radius: 10px;
+    margin-left:45%;
+    padding:6px;
+    width: 50%;
 }
 section{
-    width: 40%;
+    margin-top: 30%;
+    margin-left: 0.3%;
+    width: 35%;
     float: left;
-    padding: 10px;
+    padding: 6px;
+    background-color: yellowgreen;
+    border-radius: 10px;
+    font-family: ;
 }
 article{
     width: 40%;
@@ -34,6 +48,21 @@ footer{
     background-color: hsl(0, 0%, 86%);
     text-align: center;
     padding: 25px;
+}
+h1{
+    font-weight: 900;
+}
+#insta{
+    width: 15vh;
+}
+#tiktoksz{
+    width: 17vh;
+}
+#yt{
+    width: 20vh;
+}
+.lgo{
+    width: 20vh;
 }
 @media screen and (max-width:600px){
     aside, section, article{

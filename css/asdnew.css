@@ -18,14 +18,7 @@ header{
     width: auto;
 }
 aside{
-    width: 20%;
-    float: left;
-    padding: 10px;
-    background-color: rgb(44, 44, 44);
-    border-radius: 10px;
-    margin-left:45%;
-    padding:6px;
-    width: 50%;
+ 
 }
 section{
     margin-top: 30%;
@@ -35,7 +28,8 @@ section{
     padding: 6px;
     background-color: yellowgreen;
     border-radius: 10px;
-    font-family: ;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 5%;
 }
 article{
     width: 40%;
@@ -45,13 +39,15 @@ article{
 footer{
     display: block;
     clear: both;
-    background-color: hsl(0, 0%, 86%);
-    text-align: center;
-    padding: 25px;
+    background-color: hsl(88, 21%, 63%);
+    text-align: left;
+    padding:20px;
 }
 h1{
     font-weight: 900;
+    font-family: Arial, Helvetica, sans-serif;
 }
+
 #insta{
     width: 15vh;
 }
@@ -63,6 +59,14 @@ h1{
 }
 .lgo{
     width: 20vh;
+}
+.legal{
+    display: block;
+    width: 15%;
+}
+.iraping{
+    display: block;
+    width: 15%;
 }
 @media screen and (max-width:600px){
     aside, section, article{

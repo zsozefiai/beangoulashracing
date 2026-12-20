@@ -18,7 +18,7 @@ header{
     width: auto;
 }
 aside{
- 
+    height: 0px;
 }
 section{
     margin-top: 30%;
@@ -37,36 +37,47 @@ article{
     padding: 10px;
 }
 footer{
-    display: block;
+    display: flex;
     clear: both;
     background-color: hsl(88, 21%, 63%);
     text-align: left;
-    padding:20px;
+    padding:15px;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 5px;
+    flex-wrap: wrap;
+    font-family: Arial, Helvetica, sans-serif;
+}
+footer a{
+    text-decoration: none;
+    color: rgb(37, 34, 34);
+}
+footer a:hover{
+    color:yellowgreen;
+    text-decoration: underline;
+}
+#dolgok{
+    flex: 1 1 2px;
+}
+#dolgoks{
+    margin-top: 7%;
+    font-size: 12px;
 }
 h1{
     font-weight: 900;
     font-family: Arial, Helvetica, sans-serif;
 }
-
 #insta{
-    width: 15vh;
+    width: 6vh;
 }
 #tiktoksz{
-    width: 17vh;
+    width: 6vh;
 }
 #yt{
-    width: 20vh;
+    width: 6vh;
 }
 .lgo{
-    width: 20vh;
-}
-.legal{
-    display: block;
-    width: 15%;
-}
-.iraping{
-    display: block;
-    width: 15%;
+    width: 6vh;
 }
 @media screen and (max-width:600px){
     aside, section, article{

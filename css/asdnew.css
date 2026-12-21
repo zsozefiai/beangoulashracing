@@ -105,6 +105,10 @@ h1{
 .lgo{
     width: 6vh;
 }
+.logocska{
+    display: flex;
+    width: 20%;
+}
 @media screen and (max-width:600px){
     aside, section, article{
         width: 100%;

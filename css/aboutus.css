@@ -1,7 +1,117 @@
+*{
+    box-sizing: border-box;
+}
 body{
-    background-image: url(photos/20260aboutus2_background6221757_1.png);
-    background-size: 100%;
+    margin: 0;
+    background-image: url(photos/2005FB1.JPG);
     background-repeat: no-repeat;
+    background-size: cover;
+}
+
+footer{
+    display: flex;
+    clear: both;
+    background-color: hsl(222, 24%, 14%);
+    text-align: left;
+    padding:12px;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 5px;
+    flex-wrap: wrap;
+    font-family: Arial, Helvetica, sans-serif;
+}
+footer a{
+    text-decoration: none;
+    color: rgb(223, 250, 205);
+}
+footer h2{
+    font-size: 30px;
+    color: #c0f082;
+}
+footer h3{
+    color: #c0f082;
+    margin-top: 50%;
+}
+footer a:hover{
+    color:yellowgreen;
+    text-decoration: underline;
+}
+#dolgok{
+    flex: 1 1 2px;
+}
+#dolgoks{
+    margin-left: -10%;
+    font-size: 11px;
+}
+.sociall{
+    margin-left: -35%;
+}
+.socialsh2{
+    margin-left: -30%;
+}
+textarea{
+    resize:none;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    background-color: rgb(201, 255, 164);
+    color: rgb(0, 0, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    width: 99%;
+}
+h1{
+    font-weight: 900;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#insta{
+    width: 6vh;
+}
+#tiktoksz{
+    width: 6vh;
+}
+#yt{
+    width: 6vh;
+}
+.lgo{
+    width: 6vh;
+}
+.logocska{
+    display: flex;
+    width: 20%;
+}
+#email{
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    background-color: rgb(201, 255, 164);
+    color: rgb(0, 0, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    width: 58%;
+}
+#labelemail{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #c0f082;
+}
+form{
+    display: flex;
+    width: 25%;
+    margin-right: 6%;
+}
+button{
+    background-color: #c0f082;
+    border-radius: 6px;
+    border: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 15px;
+}
+button:hover{
+    cursor:pointer;
+    background-color: #6b8648;
+}
+@media screen and (max-width:600px){
+    aside, section, article{
+        width: 100%;
+    }
 }
 .navigation ul{
     display: block;
@@ -37,7 +147,4 @@ body{
     width: auto;
     margin-top: -5%;
     margin-bottom: 0%;
-}
-*, html{
-    scroll-behavior: smooth !important;
 }

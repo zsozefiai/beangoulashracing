@@ -13,15 +13,39 @@ header{
     padding: 25px;
 }
 .navbar{
-    background-color: hsl(0, 0%, 15%);
-    height: 50px;
-    width: auto;
+    display: flex;
+    background-color: hsl(86, 87%, 70%);
+    height: 60px;
+    width: 48%;
+    justify-content: center;
+    align-items: center;
+    margin-left: 26%;
+    margin-top: 1%;
+    text-align: center;
+    border-radius: 8px;
+}
+.navbar li{
+    display: inline;
+}
+.navbar li a{
+    text-decoration: none;
+    display: inline-block;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    text-align: center;
+    color: black;
+    font-weight: bolder;
+}
+.navbar li a:hover{
+    color: rgb(86, 119, 47);
+    text-decoration: underline #000000;
 }
 aside{
     height: 0px;
 }
 section{
-    margin-top: 20%;
+    margin-top: 22%;
     margin-left: 2%;
     width: 35%;
     float: left;
@@ -67,6 +91,10 @@ footer a:hover{
 #dolgok{
     flex: 1 1 2px;
 }
+#dolgoks{
+    margin-left: -10%;
+    font-size: 11px;
+}
 .sociall{
     margin-left: -35%;
 }
@@ -102,6 +130,7 @@ h1{
 .logocska{
     display: flex;
     width: 20%;
+    margin-top: -3%;
 }
 #email{
     border: 2px solid #ccc;

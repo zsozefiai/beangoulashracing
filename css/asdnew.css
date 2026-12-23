@@ -17,7 +17,7 @@ header{
     flex-wrap: wrap;
     align-items: center;
     padding: 0 16px;
-    background-color: darkgreen;
+    background-color: hsl(222, 24%, 14%);
 }
 
 .felsologocska img{display: block; height: 50px;}

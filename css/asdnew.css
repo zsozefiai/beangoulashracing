@@ -12,33 +12,109 @@ header{
     text-align: center;
     padding: 25px;
 }
-.navbar{
+.navigation{
     display: flex;
-    background-color: hsl(86, 87%, 70%);
-    height: auto;
-    width: 40%;
-    justify-content: center;
+    flex-wrap: wrap;
     align-items: center;
-    margin-left: 28%;
-    margin-top: 1%;
-    text-align: center;
-    border-radius: 8px;
+    padding: 0 16px;
+    background-color: darkgreen;
 }
-.navbar li{
-    display: inline;
+
+.felsologocska img{display: block; height: 50px;}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    margin: 0 0 0 auto;
+    padding: 0;
 }
-.navbar li a{
+
+.nav-links a, .nav-cta-button{
+    display: block;
+    color: white;
     text-decoration: none;
-    padding: 11px;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 30px;
-    text-align: center;
-    color: black;
-    font-weight: bolder;
+    text-transform: uppercase;
 }
-.navbar li a:hover{
-    color: rgb(86, 119, 47);
-    text-decoration: underline #000000;
+
+.nav-links a{
+    padding: 30px 16px;
+}
+
+.nav-cta-button{
+    margin-left: 16px;
+    padding: 10px 16px;
+    border: 2px solid #6cf32eef;
+    border-radius: 50px;
+}
+
+.nav-links a:hover, .nav-cta-button:hover{
+    background-color: #6cf32eef;
+    color: #111;
+}
+
+.hamburkirk{
+    display: none;
+}
+
+.upcumming{
+    margin-left: auto;
+    color: white;
+    padding: 30px 16px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.upcumming:hover{
+    background-color: #6cf32eef;
+    color: #111;
+}
+
+@media(max-width: 768px) {
+
+    .felsologocska{
+        padding: 10px 0;
+    }
+    .nav-cta-button{
+        margin-left: auto;
+    }
+    .hamburkirk{
+        display: block;
+        width: 34px;
+        margin-left: 12px;
+        padding: 0;
+        border: 0;
+        background: none;
+        cursor: pointer;
+    }
+    .bar{
+        display: block;
+        height: 4px;
+        margin: 5px 0;
+        background: white;
+    }
+    .nav-links{
+        display: none;
+        order: 1;
+        flex-basis: 100%;
+        flex-direction: column;
+        text-align: center;
+    }
+    .nav-links.open{
+        display: flex;
+    }
+    .nav-links a{
+        font-size: 28px;
+    }
+    .upcumming{
+        order: 1;
+        flex-basis: 100%;
+        text-align: center;
+        padding: 8px 0;
+    }
+
+
+
 }
 aside{
     height: 0px;
@@ -128,11 +204,6 @@ h1{
 }
 .lgo{
     width: 6vh;
-}
-.logocska{
-    display: flex;
-    width: 20%;
-    margin-top: -3%;
 }
 #email{
     border: 2px solid #ccc;

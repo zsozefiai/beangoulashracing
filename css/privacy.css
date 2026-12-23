@@ -1,0 +1,225 @@
+body {
+    margin: 0;
+    color: #c0f082;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: -20px;
+    background: url(photos/20261024003930_1.jpg) center / cover no-repeat;
+    filter: blur(8px) brightness(0.7);
+    z-index: -1;
+}
+
+footer{
+    display: flex;
+    clear: both;
+    background-color: hsl(222, 24%, 14%);
+    text-align: left;
+    padding:12px;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 5px;
+    flex-wrap: wrap;
+    font-family: Arial, Helvetica, sans-serif;
+}
+footer a{
+    text-decoration: none;
+    color: rgb(223, 250, 205);
+}
+footer h2{
+    font-size: 30px;
+    color: #c0f082;
+}
+footer h3{
+    color: #c0f082;
+    margin-top: 50%;
+}
+footer a:hover{
+    color:yellowgreen;
+    text-decoration: underline;
+}
+#dolgok{
+    flex: 1 1 2px;
+}
+#dolgoks{
+    margin-left: -10%;
+    font-size: 11px;
+}
+.sociall{
+    margin-left: -35%;
+}
+.socialsh2{
+    margin-left: -30%;
+}
+textarea{
+    resize:none;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    background-color: rgb(201, 255, 164);
+    color: rgb(0, 0, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    width: 99%;
+}
+h1{
+    font-weight: 900;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#insta{
+    width: 6vh;
+}
+#tiktoksz{
+    width: 6vh;
+}
+#yt{
+    width: 6vh;
+}
+.lgo{
+    width: 6vh;
+}
+#email{
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    background-color: rgb(201, 255, 164);
+    color: rgb(0, 0, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    width: 58%;
+}
+#labelemail{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #c0f082;
+}
+form{
+    display: flex;
+    width: 25%;
+    margin-right: 6%;
+}
+button{
+    background-color: #c0f082;
+    border-radius: 6px;
+    border: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 15px;
+}
+button:hover{
+    cursor:pointer;
+    background-color: #6b8648;
+}
+@media screen and (max-width:600px){
+    aside, section, article{
+        width: 100%;
+    }
+}
+
+
+.navigation{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 0 16px;
+    background-color: hsl(222, 24%, 14%);
+}
+
+.felsologocska img{display: block; height: 50px;}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    margin: 0 0 0 auto;
+    padding: 0;
+}
+
+.nav-links a, .nav-cta-button{
+    display: block;
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.nav-links a{
+    padding: 30px 16px;
+}
+
+.nav-cta-button{
+    margin-left: 16px;
+    padding: 10px 16px;
+    border: 2px solid #6cf32eef;
+    border-radius: 50px;
+}
+
+.nav-links a:hover, .nav-cta-button:hover{
+    background-color: #6cf32eef;
+    color: #111;
+}
+
+.hamburkirk{
+    display: none;
+}
+
+.upcumming{
+    margin-left: auto;
+    color: white;
+    padding: 30px 16px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.upcumming:hover{
+    background-color: #6cf32eef;
+    color: #111;
+}
+
+@media(max-width: 768px) {
+
+    .felsologocska{
+        padding: 10px 0;
+    }
+    .nav-cta-button{
+        margin-left: auto;
+    }
+    .hamburkirk{
+        display: block;
+        width: 34px;
+        margin-left: 12px;
+        padding: 0;
+        border: 0;
+        background: none;
+        cursor: pointer;
+    }
+    .bar{
+        display: block;
+        height: 4px;
+        margin: 5px 0;
+        background: white;
+    }
+    .nav-links{
+        display: none;
+        order: 1;
+        flex-basis: 100%;
+        flex-direction: column;
+        text-align: center;
+    }
+    .nav-links.open{
+        display: flex;
+    }
+    .nav-links a{
+        font-size: 28px;
+    }
+    .upcumming{
+        order: 1;
+        flex-basis: 100%;
+        text-align: center;
+        padding: 8px 0;
+    }
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}

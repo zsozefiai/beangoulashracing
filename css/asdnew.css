@@ -138,6 +138,9 @@ section{
 #h2join{
 margin-bottom: -2%;
 }
+#twitch-embed{
+    margin-left: 52%;
+}
 article{
     width: 37%;
     float: left;

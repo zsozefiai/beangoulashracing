@@ -62,6 +62,7 @@
         </button>
     </nav>
         <hr>
+        <div id="twitch-embed"></div>
         <section>
             <h1>Beangoulash Racing Team</h1>
             <p>Founded in November 2025, Beangoulash Racing Team is a passionate, tight-knit sim racing team based in Hungary. We compete in the GT3 category across Assetto Corsa Competizione (ACC) and iRacing.
@@ -120,5 +121,18 @@
     <script 
         src="javascrape/navigation.js">
     </script>
+    <script src="https://embed.twitch.tv/embed/v1.js"></script>
+
+    <!-- Create a Twitch.Embed object that will render within the "twitch-embed" element -->
+    <script type="text/javascript">
+      new Twitch.Embed("twitch-embed", {
+        width: 854,
+        height: 40,
+        channel: "beangoulashracing",
+        // Only needed if this page is going to be embedded on other websites
+       
+      });
+    </script>
+
 </body>
 </html>

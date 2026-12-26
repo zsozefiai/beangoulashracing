@@ -8,36 +8,6 @@
     <title>Beangoulash Racing Team</title>
 </head>
 <body>
-    <!--<nav class="navigation">
-        <ul>
-            <li><a href="asd.html">home</a></li>
-            <li><a href="aboutus.html">about us</a></li>
-            <li><a href="team.html">the team</a></li>
-            <li><a href="races.html">races</a></li>
-            <li> <a href="conatct.html">contact us</a></li>
-        </ul>
-    </nav>
-    <img class="logocska" src="css/photos/3ac2b5ddasndljkahslyrdghza9b1-7fc640c08f43.png" alt="beangoulashracing_logo">
-    <div class="container">
-        <div class="row">
-            <div class="title col-sm-4">
-                <h1>Beangoulash Racing Team</h1>
-            </div>
-            <hr>
-            <div class="specs col-sm-8">
-                <p>The BMW M4 GT3 (EVO) is a track-only endurance race car based on the G82 M4 Coupe. It features a 3.0-liter twin-turbo inline-six producing up to 590 hp and 516 lb-ft of torque, paired with a rear-wheel-drive 6-speed sequential gearbox. Built with lightweight carbon-fiber bodywork around an FIA safety cage, it weighs about 1,265 kg (2,789 lbs) and includes double-wishbone suspension, air conditioning, and a detachable Fanatec steering wheel that doubles as a sim-racing controller.</p>
-            </div>
-        </div>
-    </div>
-    <div class="nemtudom">
-        <hh1 id="szocial">follow our socials:</h1>a plusz egy h marad kulonben szet esik!!!!!!!!
-    </div>
-    <div class="social">
-        <a href="https://www.twitch.tv/beangoulashracing"><img class="lgo" id="tw" src="css/photos/129994-twitch-logo.png" alt=""></a>
-        <a href="https://www.instagram.com/beangoulashracing/"><img class="lgo" id="insta" src="css/photos/Instagram_icon.png" alt=""></a>
-        <a href="https://www.tiktok.com/@beangoulashracing"><img class="lgo" id="tiktoksz" src="css/photos/TikTok.png" alt=""></a>
-        <a href="https://www.youtube.com/@BeangoulashRacing"><img class="lgo" id="yt" src="css/photos/YouTube_full-color_icon_(2017).png" alt=""></a>
-    </div>-->
 <main>
     <nav class="navigation">
         <a class="felsologocska" href="asd.html"><img src="css/photos/3ac2b5ddasndljkahslyrdghza9b1-7fc640c08f43.png" alt="Logo"></a>
@@ -61,8 +31,10 @@
             <span class="bar"></span>
         </button>
     </nav>
-        <hr>
-        <div id="twitch-embed"></div>
+        <div class="twitch-embedclass">
+            <div id="twitch-embed"></div>
+        </div>
+        
         <section>
             <h1>Beangoulash Racing Team</h1>
             <p>Founded in November 2025, Beangoulash Racing Team is a passionate, tight-knit sim racing team based in Hungary. We compete in the GT3 category across Assetto Corsa Competizione (ACC) and iRacing.
@@ -77,6 +49,7 @@
             <h1>BMW M4 GT3</h1>
             <p>The BMW M4 GT3 is BMW M Motorsport's flagship customer race car, built to compete in GT3 endurance and sprint championships worldwide. Based on the G82-generation M4 road car and introduced in 2022 as the successor to the M6 GT3, it pairs a 590-horsepower 3.0-liter twin-turbocharged inline-six engine (P58) with a 6-speed Xtrac sequential gearbox. Engineered with extensive carbon-fiber bodywork, aggressive aerodynamics, and a Fanatec-developed steering wheel, it delivers high downforce, consistent handling for both pro and amateur drivers, and lower running costs for racing teams—further refined by the 2025 EVO update for improved braking stability, tire wear, and weight savings.</p>
         </article>
+        
         <footer>
             <div id="dolgok">
                 <h2 >Legal & Compliance</h2>
@@ -121,16 +94,14 @@
     <script 
         src="javascrape/navigation.js">
     </script>
-    <script src="https://embed.twitch.tv/embed/v1.js"></script>
+   <script src="https://embed.twitch.tv/embed/v1.js"></script>
 
-    <!-- Create a Twitch.Embed object that will render within the "twitch-embed" element -->
     <script type="text/javascript">
       new Twitch.Embed("twitch-embed", {
-        width: 854,
-        height: 40,
+        width: "97%",
+        height: 400 ,
         channel: "beangoulashracing",
-        // Only needed if this page is going to be embedded on other websites
-       
+        layout: "video",
       });
     </script>
 

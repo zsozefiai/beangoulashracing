@@ -9,29 +9,106 @@
     border-radius: 10px;
     overflow: hidden;
 }
-.navigation a{
+.navigation{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 0 16px;
+    background-color: hsl(222, 24%, 14%);
+}
+
+.felsologocska img{display: block; height: 50px;}
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    margin: 0 0 0 auto;
+    padding: 0;
+}
+
+.nav-links a, .nav-cta-button{
     display: block;
-    font-size: 200%;
-    margin: 2vh;
+    color: white;
     text-decoration: none;
-    color: aliceblue;
-    font-family: Arial, Helvetica, sans-serif;
-    font-weight: 900;
-    text-align: center;
+    text-transform: uppercase;
 }
-.navigation li{
-    float: left;
+
+.nav-links a{
+    padding: 30px 16px;
 }
-.navigation a:hover{
-    color: rgb(59, 59, 59);
-    border-radius: 8px;
+
+.nav-cta-button{
+    margin-left: 16px;
+    padding: 10px 16px;
+    border: 2px solid #6cf32eef;
+    border-radius: 50px;
 }
-.logocska{
-    display: block;
-    height: 7vh;
-    width: auto;
-    margin-top: -5%;
-    margin-bottom: 5%;
+
+.nav-links a:hover, .nav-cta-button:hover{
+    background-color: #6cf32eef;
+    color: #111;
+}
+
+.hamburkirk{
+    display: none;
+}
+
+.upcumming{
+    margin-left: auto;
+    color: white;
+    padding: 30px 16px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.upcumming:hover{
+    background-color: #6cf32eef;
+    color: #111;
+}
+
+@media(max-width: 768px) {
+
+    .felsologocska{
+        padding: 10px 0;
+    }
+    .nav-cta-button{
+        margin-left: auto;
+    }
+    .hamburkirk{
+        display: block;
+        width: 34px;
+        margin-left: 12px;
+        padding: 0;
+        border: 0;
+        background: none;
+        cursor: pointer;
+    }
+    .bar{
+        display: block;
+        height: 4px;
+        margin: 5px 0;
+        background: white;
+    }
+    .nav-links{
+        display: none;
+        order: 1;
+        flex-basis: 100%;
+        flex-direction: column;
+        text-align: center;
+    }
+    .nav-links.open{
+        display: flex;
+    }
+    .nav-links a{
+        font-size: 28px;
+    }
+    .upcumming{
+        order: 1;
+        flex-basis: 100%;
+        text-align: center;
+        padding: 8px 0;
+    }
 }
 body{
     background-color: #0e0f11;

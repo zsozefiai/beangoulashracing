@@ -83,7 +83,7 @@ aside{
     height: 0px;
 }
 section{
-    margin-top: -21%;
+    margin-top: 5%;
     margin-left: 1%;
     width: 35%;
     float: left;
@@ -91,15 +91,11 @@ section{
     background-color: yellowgreen;
     border-radius: 10px;
     font-family: Arial, Helvetica, sans-serif;
-    margin-bottom: 30%;
 }
 #h2join{
-margin-bottom: -2%;
+    margin-bottom: -2%;
 }
-.twitch-embedclass{
-    margin-left: 65%;
-    margin-top: 2%;
-}
+
 article{
     width: 37%;
     float: left;
@@ -107,9 +103,14 @@ article{
     background-color: yellowgreen;
     border-radius: 10px;
     font-family: Arial, Helvetica, sans-serif;
-    margin-top: 5%;
+    margin-top: 30%;
     margin-left: -35%;
     padding: 6px;
+}
+.twitch-embedclass{
+    margin-left: 60%;
+    margin-top: 1%;
+    margin-bottom: 25%;
 }
 hr{
     width: 56px;
@@ -212,7 +213,49 @@ button:hover{
     cursor:pointer;
     background-color: #6b8648;
 }
-@media(max-width: 768px) {
+
+
+
+
+@media(max-width: 1420px){
+    .felsologocska{
+        padding: 10px 0;
+    }
+    footer h3{
+        color: #c0f082;
+        margin-top: 50%;
+    }
+    #dolgoks{
+        margin-left: -5%;
+        font-size: 11px;
+    }
+    #dolgok{
+        margin-right: 3%;
+    }
+}
+
+
+
+
+
+@media(max-width: 1250px){
+    #dolgoks{
+        margin-top: -15%;
+        margin-left: 1%;
+    }
+    textarea{
+        width: 120%;
+    }
+    #email{
+        width: 100%;
+    }
+}
+
+
+
+
+
+@media(max-width: 890px) {
 
     .felsologocska{
         padding: 10px 0;
@@ -254,7 +297,5 @@ button:hover{
         text-align: center;
         padding: 8px 0;
     }
-    aside, section, article{
-        width: 100%;
-    }
+    
 }

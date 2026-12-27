@@ -311,3 +311,21 @@ button:hover{
     }
     
 }
+
+@media(max-width: 760px){
+    section, article{
+        width: 90%;
+        margin-left: 5%;
+    }
+    .twitch-embedclass{
+        margin-bottom: 5%;
+        margin-left: 10%;
+        margin-top: 100%;
+    }
+    #dolgoks{
+        margin-bottom: 7%;
+    }
+    form{
+        visibility: hidden;
+    }
+}

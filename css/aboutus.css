@@ -1,10 +1,12 @@
 body {
     margin: 0;
-    color: #c0f082;
-
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment:fixed;
 }
 main {
     flex: 1;
@@ -15,9 +17,30 @@ body::before {
     content: "";
     position: fixed;
     inset: -20px;
-    background: url(photos/20261024003654_1.jpg) center / cover no-repeat;
+    background-image: url(photos/20261024003654_1.jpg);
     filter: blur(8px) brightness(0.7);
     z-index: -1;
+}
+section{
+    margin-top: 5%;
+    margin-left: 1%;
+    width: 55%;
+    float: left;
+    padding: 6px;
+    background-color: yellowgreen;
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+aside{
+    width: 40%;
+    float: left;
+    padding: 10px;
+    background-color: yellowgreen;
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 6px;
+    margin-left: 58%;
+    margin-top: -23%;
 }
 
 footer{
@@ -117,12 +140,6 @@ button:hover{
     cursor:pointer;
     background-color: #6b8648;
 }
-@media screen and (max-width:600px){
-    aside, section, article{
-        width: 100%;
-    }
-}
-
 
 .navigation{
     display: flex;
@@ -130,6 +147,7 @@ button:hover{
     align-items: center;
     padding: 0 16px;
     background-color: hsl(222, 24%, 14%);
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .felsologocska img{display: block; height: 50px;}
@@ -181,47 +199,9 @@ button:hover{
     background-color: #6cf32eef;
     color: #111;
 }
-
-@media(max-width: 768px) {
-
-    .felsologocska{
-        padding: 10px 0;
-    }
-    .nav-cta-button{
-        margin-left: auto;
-    }
-    .hamburkirk{
-        display: block;
-        width: 34px;
-        margin-left: 12px;
-        padding: 0;
-        border: 0;
-        background: none;
-        cursor: pointer;
-    }
-    .bar{
-        display: block;
-        height: 4px;
-        margin: 5px 0;
-        background: white;
-    }
-    .nav-links{
-        display: none;
-        order: 1;
-        flex-basis: 100%;
-        flex-direction: column;
-        text-align: center;
-    }
-    .nav-links.open{
-        display: flex;
-    }
-    .nav-links a{
-        font-size: 28px;
-    }
-    .upcumming{
-        order: 1;
-        flex-basis: 100%;
-        text-align: center;
-        padding: 8px 0;
-    }
+#upcuumingp{
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
 }
+

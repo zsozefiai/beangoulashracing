@@ -38,6 +38,12 @@
     footer h3{
         margin-top: 10px;
     }
+    aside{
+        float: none;
+        clear: both;
+        width: auto;
+        margin: 20px 5%;
+    }
 }
 
 @media(max-width: 900px) {

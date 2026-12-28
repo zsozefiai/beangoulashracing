@@ -1,0 +1,119 @@
+@media(max-width: 1450px){
+    .felsologocska{
+        padding: 10px 0;
+    }
+    section, article{
+        width: 50%;
+    }
+    article{
+        margin-left: 1%;
+        margin-top: 5%;
+    }
+
+    .twitch-embedclass{
+        margin: 5% 1% 5% 53%;
+    }
+
+    #dolgok{
+        margin: 0;
+    }
+    .sociall, .socialsh2{
+        margin-left: 0;
+    }
+    form{
+        width: 30%;
+        margin-right: 0;
+    }
+    #sodolgok{
+        width: 100%;
+    }
+    #email, textarea{
+        width: 100%;
+    }
+    #dolgoks{
+        flex-basis: 100%;
+        margin: 0;
+        text-align: center;
+    }
+    footer h3{
+        margin-top: 10px;
+    }
+}
+
+@media(max-width: 900px) {
+    .felsologocska{
+        padding: 10px 0;
+    }
+    .nav-cta-button{
+        margin-left: auto;
+    }
+    .hamburkirk{
+        display: block;
+        width: 34px;
+        margin-left: 12px;
+        padding: 0;
+        border: 0;
+        background: none;
+        cursor: pointer;
+    }
+    .bar{
+        display: block;
+        height: 4px;
+        margin: 5px 0;
+        background: white;
+    }
+    .nav-links{
+        display: none;
+        order: 1;
+        flex-basis: 100%;
+        flex-direction: column;
+        text-align: center;
+    }
+    .nav-links.open{
+        display: flex;
+    }
+    .nav-links a{
+        font-size: 28px;
+    }
+    .upcumming{
+        order: 1;
+        flex-basis: 100%;
+        text-align: center;
+        padding: 8px 0;
+    }
+
+    form{
+        width: 100%;
+    }
+}
+
+@media(max-width: 760px){
+    section, article{
+        width: 90%;
+        margin-left: 5%;
+    }
+
+    .twitch-embedclass{
+        clear: both;
+        margin: 0 5%;
+        padding: 20px 0;
+    }
+
+    footer{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 10px;
+        padding: 20px 16px;
+    }
+    #dolgok{
+        flex: none;
+    }
+    footer h2{
+        font-size: 24px;
+        margin: 10px 0;
+    }
+    form{
+        max-width: 400px;
+    }
+}
